@@ -13,9 +13,9 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 });
 
-//This file contains basic calculator function
-function add(a, b, c, d, e) {
-    return a + b + c + d + e;
+// This file contains basic calculator functions
+function add(a, b) {
+    return a + b;
 }
 
 function subtract(a, b) {
